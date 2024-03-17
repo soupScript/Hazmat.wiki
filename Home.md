@@ -1,10 +1,12 @@
 # **DOCUMENTATION**
 
 _Running code_
+
 Make a directory and insert hazrunner.py into the directory. You can do this or just have only one copy of hazrunner, but you will need to know all the file that you're trying to run's location.
 Open the runner and type in 'hazr -r', you type help for other commands, but only hazr -r and other mandatory commands will be listed in the docs. You will then be prompted to give either a path or a filename depending on whether the runner is in the same directory as the file being run.
 
 _Hello world_
+
 To indicate you are using a function, you must use the key character '#'. Then type the function name. To output something into the terminal, you must use the command printlin(), then enter the arguments. The full command would look like:
 **#printlin('Hello World');**
 Keep in mind semicolons are only necessary in some parts of hazmat, but it is good practice to always use them.
