@@ -7,6 +7,6 @@ Open the runner and type in 'hazr -r', you type help for other commands, but onl
 
 _Hello world_
 
-To indicate you are using a function, you must use the key character '#'. Then type the function name. To output something into the terminal, you must use the command printlin(), then enter the arguments. The full command would look like:
-**#printlin('Hello World');**
-Keep in mind semicolons are only necessary in some parts of hazmat, but it is good practice to always use them.
+To indicate you are using a function, you must use the key character '#'. Then type the function name. To output something into the terminal, you must use the command println(), then enter the arguments. The full command would look like:
+**#println("Hello World");**
+Keep in mind semicolons are only necessary in some parts of hazmat, but it is good practice to always use them. As of hazmat 0.11, you cannot skip to arguments, such as inputing bools for the flush parameter or and end parameter, but these will be added in hazmat 0.2
