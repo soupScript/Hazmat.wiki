@@ -9,13 +9,18 @@ _Hello world_
 
 To indicate you are using a function, you must use the key character '#'. Then type the function name. To output something into the terminal, you must use the command println(), then enter the arguments. The full command would look like:
 **#println("Hello World");**
-Keep in mind semicolons are only necessary in some parts of hazmat, but it is good practice to always use them. As of hazmat 0.11, you cannot skip to arguments, such as inputing bools for the flush parameter or and end parameter, but these will be added in hazmat 0.2
+As of hazmat 0.11, you cannot skip to arguments, such as inputting bools for the flush parameter or strings for end parameter, but these will be added in hazmat 0.2
 
 _Variables variables variables variables!!!11!!!_
 
-To initialise a variable use the key ! and then the variable name, whitespace is (I think) automatically stripped, and if it is not i will add that in hazmat 0.2. After an = sign, give the value and then a semicolon. Semicolons are mandatory in this part of hazmat, and they cannot be put into strings as hazrunner will assume it is the end of the declaration.
+To initialise a variable use the key ! and then the variable name, whitespace is (I think) automatically stripped, and if it is not i will add that in hazmat 0.2. After an = sign, give the value and then a semicolon.
 
 
 Example:
 
 !myVar=3;
+
+Variable rules:
+
+*No sPeCiAl cHaRaCtErS!!1111*
+Some special chars _might_ be allowed but probably not, as the interpreter relies on indexing to find endpoints, and those endpoints are usually special chars.
