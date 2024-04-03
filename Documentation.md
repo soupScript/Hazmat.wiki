@@ -1,4 +1,4 @@
-# **Editing Running code, Hello World, and variables.**
+# **Running code, Hello World, and variables.**
 
 _Running code_
 
