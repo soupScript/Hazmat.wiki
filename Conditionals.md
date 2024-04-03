@@ -15,4 +15,4 @@ Now we look like this:
 ?1~==~1{#println|"Hello World"}/end
 
 
-(Yes, you do have to put /end at the end. It's pathetic but its mandatory, especially for the else statements coming in, you guess it, hazmat 0.2)
+(Yes, you do have to put /end at the end. It's pathetic but its mandatory, especially for the else statements coming in, you guessed it, hazmat 0.2)
