@@ -12,7 +12,8 @@ Then write a pair of curly braces, and in those curly braces write the **functio
 Now we look like this:
 
 
-`?1~==~1{#println|"Hello World"}/end`
+`?1~==~1{#println|"Hello World"};`
 
+But what if 1 isnt 1, shouldn't we have an else statement?
 
-(Yes, you do have to put /end at the end. It's pathetic but its mandatory, especially for the else statements coming in, you guessed it, hazmat 0.2)
+`?1~==~1{#println|"Hello World"}else{#println|"awww"};`
