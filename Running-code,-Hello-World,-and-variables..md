@@ -13,7 +13,7 @@ To indicate you are using a function, you must use the key character '#'. Then t
 `#println("Hello World");`
 
 
-As of hazmat 0.11, you cannot skip to arguments, such as inputting bools for the flush parameter or strings for end parameter, but these will be added in hazmat 0.2
+As of hazmat 0.13, you cannot skip to arguments, such as inputting bools for the flush parameter or strings for end parameter, but these will be added in hazmat 0.2. Also note you can use the #print function to print a singular line.
 
 _Variables variables variables variables!!!11!!!_
 
